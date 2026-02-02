@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "mohammad_daniyals",
+  "info": {
+    "singularName": "mohammad-daniyal",
+    "pluralName": "mohammad-daniyals",
+    "displayName": "MOHAMMAD DANIYAL"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "Email": {
+      "type": "email"
+    },
+    "Bio": {
+      "type": "richtext"
+    },
+    "Photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "joined_at": {
+      "type": "date"
+    },
+    "is_active": {
+      "type": "boolean"
+    }
+  }
+}
